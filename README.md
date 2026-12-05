@@ -4,6 +4,8 @@
 
 BodyVJ is an experimental visual instrument exploring how a person's movement and sound can become expressive, real-time visual effects. It combines browser-based body tracking, a 3D graphics pipeline, and audio-reactive systems to create an immersive performance-oriented experience.
 
+**Live interactive portfolio:** [www.stevinair.com](https://www.stevinair.com) — experience the project through the existing personal showcase site.
+
 > This repository is a public project showcase. It intentionally does not contain the full application source code, private development history, local recordings, credentials, or internal working files.
 
 ## Project highlights
